@@ -1,29 +1,7 @@
-1. [Konštrukcia sedadla a uchytenie](#konštrukcia-sedadla-a-uchytenie)  
-2. [Poťah sedadla](#poťah-sedadla)  
+* [Konštrukcia sedadla a uchytenie](#konštrukcia-sedadla-a-uchytenie)  
+* [Poťah sedadla](#poťah-sedadla)  
 # Konštrukcia sedadla a uchytenie
 ...snip...
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Poťah sedadla
-
-asdf
+Sedadlo sa vyberá zatlačením oceľového drôtu vo výreze na zadnej časti opierky/sedačky a jej potiahnutím v smere odistenia
