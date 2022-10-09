@@ -1,0 +1,1 @@
+Konštrukcia sedadlo a poťah
